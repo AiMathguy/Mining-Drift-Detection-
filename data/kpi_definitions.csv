@@ -1,0 +1,35 @@
+KPI_Name,Description,Unit,Category
+Timestamp,Record Timestamp,datetime,Metadata
+Equipment_ID,Equipment Identifier,string,Metadata
+Equipment_Type,Equipment Category,string,Metadata
+Manufacturer,Manufacturer,string,Metadata
+Model_Number,Model Number,string,Metadata
+Rated_Capacity_Tons,Rated Capacity,tons,Asset
+Design_Life_Hours,Expected Lifetime,hours,Asset
+Operating_Hours,Accumulated Runtime,hours,Asset
+Equipment_Age_Years,Age,years,Asset
+Load_Percentage,Equipment Load,%,Operations
+Engine_RPM,Engine Speed,rpm,Operations
+Fuel_Rate_L_hr,Fuel Consumption,L/hr,Operations
+Hydraulic_Pressure_bar,Hydraulic Pressure,bar,Operations
+Cycle_Count,Operation Cycles,count,Operations
+Operating_Mode,Current Mode,string,Operations
+Bearing_Temp_C,Bearing Temperature,°C,Condition
+Gearbox_Temp_C,Gearbox Temperature,°C,Condition
+Vibration_RMS_mm_s,Vibration Level,mm/s,Condition
+Misalignment_Index,Alignment Score,index,Condition
+Oil_Particles_ppm,Particle Contamination,ppm,Lubrication
+Oil_Water_Content_ppm,Water Contamination,ppm,Lubrication
+Metal_Wear_ppm,Wear Metals,ppm,Lubrication
+Battery_Voltage,Battery Voltage,V,Electrical
+Brake_Wear_Percent,Brake Wear,%,Mechanical
+Tire_Wear_Percent,Tire Wear,%,Mechanical
+Ambient_Temp_C,Ambient Temperature,°C,Environment
+Dust_Concentration_mg_m3,Dust Level,mg/m3,Environment
+Humidity_Percent,Humidity,%,Environment
+Thermal_Delta,Bearing-Ambient Delta,°C,Derived
+Health_Index,Equipment Health,0-100,Derived
+Failure_Code,Failure Category,string,Target
+RUL_linear,Remaining Useful Life,hours,Target
+RUL_capped,Adjusted Remaining Life,hours,Target
+Health_State,Health Category,string,Target

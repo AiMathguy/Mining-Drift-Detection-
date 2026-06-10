@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+feast
+pymongo
+fastapi
+uvicorn
+joblib
+pyarrow
+evidently
+seaborn
+scipy
+matplotlib
